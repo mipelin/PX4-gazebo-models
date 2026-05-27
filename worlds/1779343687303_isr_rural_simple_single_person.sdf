@@ -1,0 +1,132 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="1779343687303_isr_rural_simple_single_person">
+    <gravity>0 0 -9.8066</gravity>
+    <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <latitude_deg>36.38591274143771</latitude_deg>
+      <longitude_deg>-6.03973388671875</longitude_deg>
+      <elevation>24.80000000000109</elevation>
+    </spherical_coordinates>
+    <physics type="ode">
+      <max_step_size>0.004</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+      <real_time_update_rate>250</real_time_update_rate>
+    </physics>
+    <light type="directional" name="sun">
+      <cast_shadows>false</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <constant>0.9</constant>
+        <linear>0.01</linear>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+    <include>
+      <uri>model://helipad</uri>
+    </include>
+    <model name="road_0001">
+      <static>true</static>
+      <pose>228.21 -393.45 11.47 0.0000 0.0000 3.1200</pose>
+      <link name="link">
+        <visual name="road">
+          <geometry>
+            <box>
+              <size>15.01 3.50 0.02</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.56 0.43 0.31 1</ambient>
+            <diffuse>0.56 0.43 0.31 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="road_0002">
+      <static>true</static>
+      <pose>215.86 -391.86 10.33 0.0000 0.0000 2.8500</pose>
+      <link name="link">
+        <visual name="road">
+          <geometry>
+            <box>
+              <size>10.11 3.50 0.02</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.52 0.39 0.27 1</ambient>
+            <diffuse>0.52 0.39 0.27 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="road_0003">
+      <static>true</static>
+      <pose>208.84 -388.89 9.75 0.0000 0.0000 2.5300</pose>
+      <link name="link">
+        <visual name="road">
+          <geometry>
+            <box>
+              <size>5.31 3.50 0.02</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.54 0.41 0.29 1</ambient>
+            <diffuse>0.54 0.41 0.29 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="road_0004">
+      <static>true</static>
+      <pose>200.58 -381.77 8.92 0.0000 0.0000 2.4000</pose>
+      <link name="link">
+        <visual name="road">
+          <geometry>
+            <box>
+              <size>16.54 3.50 0.02</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.53 0.40 0.28 1</ambient>
+            <diffuse>0.53 0.40 0.28 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <include>
+      <name>person_walking_test_001</name>
+      <pose>224.00 -350.00 1.00 0.0000 0.0000 0.0000</pose>
+      <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Walking person</uri>
+    </include>
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>1 1</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>500 500</size>
+            </plane>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0.8 1</ambient>
+            <diffuse>0.8 0.8 0.8 1</diffuse>
+            <specular>0.8 0.8 0.8 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>
